@@ -1,0 +1,6 @@
+tanggal : 14
+Jenis Barang : celana pendek 
+Jumlah : 10
+No Inventaris : 7
+Kondisi Barang : rusak
+Keterangan : masuk
